@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule; premarket SPY 731.36 flat (+0.05%) after Friday's +2% half-day rally; VIX 23.8. Only scheduled data found is Chicago PMI (usually 9:45, before the 10:00 signal) and minor Dallas Fed survey at 10:30; ISM manufacturing is tomorrow. No confirmed major 10:00-12:00 event. Core gross ~0.92, so full size does not over-stack risk. Search found no dated 2026-11-30 news; unverified items excluded."
+  ],
+  "sources": [
+    "https://www.mnimarkets.com/chicago-business-barometer-publication-calendar,https://chicagofed.org/research/data/data-release-calendar"
+  ],
+  "decided_at": "2026-11-30T08:23:47.998692-05:00"
+}
