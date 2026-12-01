@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-01",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.6,
+  "reasons": [
+    "ISM Manufacturing PMI (November) is released at 10:00 ET today (first business day of the month), the minute the add-on reads its 30-minute signal and enters, so the opening trend can be overturned by the release; JOLTS may also be at 10:00 (not confirmed). Same treatment as 11-24 (Conference Board at 10:00, NO_GO). Context: SPY premarket 736.08 (+0.54%), 5-day +6.0% rebound, VIX 22.0, still below SMA20/50. No dated 2026-12-01 news found; shadow return still logged for the GO/NO_GO comparison."
+  ],
+  "sources": [
+    "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/,https://www.cmegroup.com/education/events/econoday/703730"
+  ],
+  "decided_at": "2026-12-01T08:22:16.111527-05:00"
+}
