@@ -1,14 +1,14 @@
 # Forward test journal — core portfolio, intraday add-on, fade (shadow)
 
-Sessions logged: 11; add-on signal days: 1; GO decisions: 7; add-on trades: 0, P&L $0; fade shadow signals: 4, avg -0.02R
+Sessions logged: 12; add-on signal days: 2; GO decisions: 7; add-on trades: 0, P&L $0; fade shadow signals: 4, avg -0.02R
 
 Does Claude's morning decision separate good add-on days from bad ones? (shadow return 10:00 -> 11:55, traded or not)
 
 | group | add-on signal days | avg shadow return | total |
 |---|---:|---:|---:|
 | decided GO | 0 | – | – |
-| decided NO_GO | 1 | -0.602% | -0.60% |
-| all add-on signal days | 1 | -0.602% | -0.60% |
+| decided NO_GO | 2 | -0.225% | -0.45% |
+| all add-on signal days | 2 | -0.225% | -0.45% |
 
 | date       | decision   |   confidence | regime        |   addon_efficiency | addon_signal   |   addon_shadow_ret_% | addon_traded   |   addon_pnl_usd |   core_gross |   core_orders |   core_unfilled | leaps_signal   |   leaps_bought |   leaps_sold |   leaps_open | fade_signal   |   fade_shadow_R | traded   |   paper_pnl_usd |
 |:-----------|:-----------|-------------:|:--------------|-------------------:|:---------------|---------------------:|:---------------|----------------:|-------------:|--------------:|----------------:|:---------------|---------------:|-------------:|-------------:|:--------------|----------------:|:---------|----------------:|
@@ -23,3 +23,4 @@ Does Claude's morning decision separate good add-on days from bad ones? (shadow 
 | 2026-11-26 | NO_GO      |         1.00 | nan           |             nan    |                |               nan    | False          |             nan |       nan    |             0 |               0 |                |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
 | 2026-11-27 | NO_GO      |         0.90 | down/vix>=20  |               0.36 | False          |               nan    | False          |             nan |       nan    |             0 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
 | 2026-11-30 | GO         |         0.50 | down/vix>=20  |               0.07 | False          |               nan    | False          |             nan |         0.93 |             3 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
+| 2026-12-01 | NO_GO      |         0.60 | down/vix>=20  |               0.27 | True           |                 0.15 | False          |             nan |         0.88 |             3 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
