@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.55,
+  "reasons": [
+    "Default GO: no hard rule and no major 10:00-12:00 ET release found. ADP employment is 8:15 (before the open); BLS county/metro employment at 10:00 is minor; JOLTS was yesterday; any Beige Book would be 14:00, after the 11:55 exit. SPY premarket 739.33 flat (+0.03%) after +1.0% yesterday; VIX 19.3 (regime eased to vix15-20), SPY back above SMA20. Core gross ~0.88, so full size does not over-stack risk. No dated 2026-12-02 news found."
+  ],
+  "sources": [
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm,https://www.financecalendar.com/events/category/economic-indicators/2026-12/"
+  ],
+  "decided_at": "2026-12-02T08:21:22.241273-05:00"
+}
