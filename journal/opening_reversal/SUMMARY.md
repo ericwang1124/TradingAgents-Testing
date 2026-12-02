@@ -1,6 +1,6 @@
 # Forward test journal — core portfolio, intraday add-on, fade (shadow)
 
-Sessions logged: 12; add-on signal days: 2; GO decisions: 7; add-on trades: 0, P&L $0; fade shadow signals: 4, avg -0.02R
+Sessions logged: 13; add-on signal days: 2; GO decisions: 8; add-on trades: 0, P&L $0; fade shadow signals: 5, avg -0.22R
 
 Does Claude's morning decision separate good add-on days from bad ones? (shadow return 10:00 -> 11:55, traded or not)
 
@@ -24,3 +24,4 @@ Does Claude's morning decision separate good add-on days from bad ones? (shadow 
 | 2026-11-27 | NO_GO      |         0.90 | down/vix>=20  |               0.36 | False          |               nan    | False          |             nan |       nan    |             0 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
 | 2026-11-30 | GO         |         0.50 | down/vix>=20  |               0.07 | False          |               nan    | False          |             nan |         0.93 |             3 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
 | 2026-12-01 | NO_GO      |         0.60 | down/vix>=20  |               0.27 | True           |                 0.15 | False          |             nan |         0.88 |             3 |               0 | False          |              0 |            0 |         0.00 | False         |          nan    | False    |             nan |
+| 2026-12-02 | GO         |         0.55 | down/vix15-20 |               0.19 | False          |               nan    | False          |             nan |         0.88 |             1 |               0 | False          |              0 |            0 |         0.00 | True          |           -1.02 | False    |             nan |
