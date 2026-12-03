@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "run_at": "2026-12-03T15:45:00.000907-05:00",
+  "equity": 101627.99,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0386,
+    "DBC": 0.0451,
+    "GLD": 0.0437,
+    "HYG": 0.1326,
+    "IEF": 0.0752,
+    "IWM": 0.0219,
+    "QQQ": 0.1223,
+    "RSP": 0.0482,
+    "SPY": 0.1523,
+    "SVXY": 0.0134,
+    "TLT": 0.0527,
+    "UUP": 0.0615,
+    "XLK": 0.0383
+  },
+  "targets_usd": {
+    "IBIT": 3926.82,
+    "DBC": 4587.3,
+    "GLD": 4442.14,
+    "HYG": 13478.11,
+    "IEF": 7638.16,
+    "IWM": 2221.29,
+    "QQQ": 12425.31,
+    "RSP": 4898.73,
+    "SPY": 15477.42,
+    "SVXY": 1363.87,
+    "TLT": 5357.96,
+    "UUP": 6250.29,
+    "XLK": 3891.75
+  },
+  "gross_exposure": 0.846,
+  "orders": [
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 4,
+      "est_usd": 2954.28
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 4,
+      "filled_qty": 4.0,
+      "attempts": [
+        {
+          "id": "c4e8fbfe-5e57-4afd-8fb9-f2b9e966d4c5",
+          "status": "filled",
+          "filled_qty": 4.0,
+          "avg_price": "738.495"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
