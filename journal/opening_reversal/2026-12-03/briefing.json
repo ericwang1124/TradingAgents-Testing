@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:21:30.068214-05:00",
+  "symbol": "SPY",
+  "session": {
+    "open": "09:30",
+    "close": "16:00",
+    "prev_session": "2026-12-02"
+  },
+  "levels": {
+    "prev_close": 738.82,
+    "prev_high": 741.32,
+    "prev_low": 736.75,
+    "prev_poc": 739.02,
+    "prev_vah": 740.69,
+    "prev_val": 738.47,
+    "premarket_high": 731.91,
+    "premarket_low": 729.99
+  },
+  "premarket": {
+    "last_price": 731.91,
+    "implied_gap_pct": -0.935,
+    "gap_down_setup_possible": true,
+    "release_830_volume_ratio_iex": null
+  },
+  "regime": {
+    "label": "down/vix15-20",
+    "vix_prev_close": 18.38,
+    "prev_close_vs_sma20_pct": 0.4,
+    "prev_close_vs_sma50_pct": -2.18,
+    "atr14_pct": 2.12,
+    "ret_1d_pct": -0.04,
+    "ret_5d_pct": 2.79
+  },
+  "events": {
+    "fomc_today": false,
+    "fomc_yesterday": false,
+    "cpi_today": false,
+    "jobs_report_today": false,
+    "monthly_opex": false,
+    "megacap_earnings_since_last_close": []
+  },
+  "hard_rules": {
+    "fomc_day": false,
+    "fomc_next_day": false,
+    "cpi_day": false,
+    "jobs_day": false,
+    "half_day": false,
+    "market_closed": false
+  },
+  "hard_no_go": false,
+  "historical": {
+    "strategy": "gap-down reversal short, 1R target, flat 10:45 (2019-2026 backtest, underlying R)",
+    "overall": {
+      "trades": 459,
+      "win_pct": 50.1,
+      "avg_R": -0.02,
+      "total_R": -9.3
+    },
+    "this_regime": {
+      "trades": 31,
+      "win_pct": 32.3,
+      "avg_R": -0.36,
+      "total_R": -11.1
+    },
+    "major_event_days": {
+      "trades": 113,
+      "win_pct": 46.9,
+      "avg_R": -0.09,
+      "total_R": -10.2
+    },
+    "other_days": {
+      "trades": 459,
+      "win_pct": 50.1,
+      "avg_R": -0.02,
+      "total_R": -9.3
+    }
+  },
+  "news": []
+}

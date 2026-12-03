@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.55,
+  "reasons": [
+    "ISM Services PMI (November) is due at 10:00 ET today (third business day of the month, ISM's standard schedule; exact 2026 date not confirmed by search), the minute the add-on reads its signal and enters. Same treatment as 11-24 (Conference Board) and 12-01 (ISM Manufacturing); kept consistent for the GO/NO_GO comparison even though 12-01's skipped signal would have made +0.15%. Context: SPY premarket 731.91 (-0.94%), cause not found in search; VIX 18.4; weekly jobless claims at 8:30 before the open. Shadow return still logged."
+  ],
+  "sources": [
+    "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/,https://www.prnewswire.com/news-releases/services-pmi-at-52-6-november-2025-ism-services-pmi-report-302630958.html"
+  ],
+  "decided_at": "2026-12-03T08:21:50.623084-05:00"
+}
