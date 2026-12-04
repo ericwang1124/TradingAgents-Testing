@@ -1,0 +1,23 @@
+{
+  "available": true,
+  "gap_pct": -0.67,
+  "addon": {
+    "available": true,
+    "open": 734.11,
+    "p10": 732.3699,
+    "direction": -1.0,
+    "efficiency": 0.128824727003516,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": false
+  },
+  "live_signal": {
+    "entry_time": "09:37",
+    "exit_time": "09:47",
+    "entry": 734.62,
+    "stop": 736.4209,
+    "r_multiple": 0.9837029070555423,
+    "exit_reason": "target"
+  },
+  "original_rules": null
+}
