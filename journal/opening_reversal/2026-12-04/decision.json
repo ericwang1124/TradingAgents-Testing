@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.9,
+  "reasons": [
+    "Hard rule jobs_day: November employment report at 8:30 ET today. SPY premarket 735.00 (-0.55%); VIX 18.5. Shadow return still logged."
+  ],
+  "sources": [
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  ],
+  "decided_at": "2026-12-04T08:21:06.052946-05:00"
+}
