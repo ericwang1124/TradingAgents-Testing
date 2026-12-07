@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "Default GO: no hard rule and no major 10:00-12:00 ET release or Fed speaker found (Fed blackout; FOMC meets Dec 8-9 with a hike widely expected Wednesday; CPI Thursday). Context: Friday's November payrolls -6K vs +90K expected, SPY -1.5% Friday; premarket 725.33 (-0.38%), VIX 21.7, below SMA20/50. S&P quarterly changes announced Friday (LNG, ROIV in; ARE, MOS out, effective Dec 21) - single-stock, not an SPY shock. Core gross ~0.87, so full size does not over-stack risk."
+  ],
+  "sources": [
+    "https://foxbusiness.com/economy/us-jobs-report-november-2026,https://www.federalreserve.gov/newsevents/2026-december.htm,https://tradingeconomics.com/articles/12042026175734.htm,https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  ],
+  "decided_at": "2026-12-07T08:21:10.330513-05:00"
+}
