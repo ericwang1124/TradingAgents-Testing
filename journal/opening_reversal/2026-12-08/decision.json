@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.55,
+  "reasons": [
+    "No hard rules. No 10:00 ET release today (JOLTS was Dec 1; only 8:30 trade balance/productivity, NFIB 6:00); 10y auction 13:00 is after the add-on window; FOMC day 1 of 2 with decision Wed 14:00 and Fed in blackout, so no Fed speakers 10-12. Futures +0.3-0.55% on chip rebound after two down days; regime down/vix>=20 (VIX 23.3) but no extreme overnight shock. Core gross ~0.93."
+  ],
+  "sources": [
+    "https://uk.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-5023048 https://www.newyorkfed.org/research/calendars/i-dec26.html https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting"
+  ],
+  "decided_at": "2026-12-08T08:21:02.078967-05:00"
+}
