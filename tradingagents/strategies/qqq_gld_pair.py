@@ -387,8 +387,76 @@ def main():
     lines += ["**Adoption test (QQQ-GLD, pre-registered)**", "", fmt(ad.set_index(["variant", "z_in", "filter", "side"])), ""]
     lines += [f"Variants passing: {int(ad['passes'].sum())} of {len(ad)}.", ""]
 
+    lines += post_hoc_decomposition(pairs["QQQ-GLD"], ad)
+
     OUT.write_text("\n".join(lines))
     print("\n".join(lines))
+
+
+def post_hoc_decomposition(pair, ad) -> list[str]:
+    """Added AFTER the first run: is a passing variant a pair effect, or one leg's own trend?
+
+    For each passing variant: split its P&L into the QQQ leg and the GLD leg, and run the same
+    rule on each symbol alone (spread = the symbol's own log price, beta = 0).
+    """
+    ds, la, lb, _, _ = pair
+    passing = ad[ad["passes"]]
+    out = ["## 4. Post-hoc check of the passing variant(s) (added after the first run)", ""]
+    if passing.empty:
+        return out + ["Nothing passed.", ""]
+    stats = trailing_stats(la, lb)
+    zeros = np.zeros_like(la)
+    r1a, r1b = kmin_returns(la, 1), kmin_returns(lb, 1)
+    solo_sigma = {
+        "QQQ": np.array([np.nan] * LOOKBACK + [r1a[d - LOOKBACK : d].std() for d in range(LOOKBACK, len(la))]),
+        "GLD": np.array([np.nan] * LOOKBACK + [r1b[d - LOOKBACK : d].std() for d in range(LOOKBACK, len(lb))]),
+    }
+    hmask = np.array([d >= SPLIT for d in ds])
+    half_days = {"H1 2025": list(ds[LOOKBACK:][~hmask[LOOKBACK:]]), "H2 2026": list(ds[hmask])}
+    rows = []
+    for _, p in passing.iterrows():
+        side = 1 if p["side"] == "reversion" else -1
+        cf = p["filter"] == "corr"
+        tr = backtest(ds, la, lb, stats, p["variant"], p["z_in"], cf)
+        day_idx = {d: i for i, d in enumerate(ds)}
+        q_leg, g_leg = [], []
+        for _, t in tr.iterrows():
+            i = day_idx[t["day"]]
+            scale = side * t["pos"] / (1 + abs(t["beta"]))
+            q_leg.append(scale * (la[i, t["exit"]] - la[i, t["entry"]]))
+            g_leg.append(-scale * t["beta"] * (lb[i, t["exit"]] - lb[i, t["entry"]]))
+        tr["q_leg"], tr["g_leg"] = q_leg, g_leg
+        label = f"{p['variant']} z>={p['z_in']} {p['filter']} {p['side']}"
+        for h, hd in half_days.items():
+            sub = tr[tr["day"].isin(hd)]
+            rows.append({"rule": label, "run": "pair: QQQ leg only", "half": h,
+                         "trades": len(sub), "gross_bp": 1e4 * sub["q_leg"].mean()})
+            rows.append({"rule": label, "run": "pair: GLD leg only", "half": h,
+                         "trades": len(sub), "gross_bp": 1e4 * sub["g_leg"].mean()})
+        for sym, series in (("QQQ", la), ("GLD", lb)):
+            solo_stats = (np.zeros(len(ds)), np.ones(len(ds)), solo_sigma[sym])
+            st = backtest(ds, series, zeros, solo_stats, p["variant"], p["z_in"], False)
+            for h, hd in half_days.items():
+                s = summarize(st[st["day"].isin(hd)], hd, side)
+                rows.append({"rule": label, "run": f"{sym} alone, same rule", "half": h,
+                             "trades": s.get("trades", 0), "gross_bp": s.get("gross_bp"),
+                             "net_bp": s.get("net_bp"), "net_stress_bp": s.get("net_stress_bp"),
+                             "sharpe_net": s.get("sharpe_net")})
+        for h, hd in half_days.items():
+            s = summarize(tr[tr["day"].isin(hd)], hd, side)
+            rows.append({"rule": label, "run": "pair as tested", "half": h, "trades": s["trades"],
+                         "gross_bp": s["gross_bp"], "net_bp": s["net_bp"],
+                         "net_stress_bp": s["net_stress_bp"], "sharpe_net": s["sharpe_net"]})
+    df = pd.DataFrame(rows).set_index(["rule", "run", "half"]).sort_index()
+    out += [
+        "Per-trade gross split into the two legs (bp per $1 of the pair's gross notional), and the same "
+        "rule run on each symbol by itself ($1 notional, beta = 0, sigma from that symbol's own 1-minute "
+        "returns over the previous 20 sessions).",
+        "",
+        fmt(df),
+        "",
+    ]
+    return out
 
 
 if __name__ == "__main__":
