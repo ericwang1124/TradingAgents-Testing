@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.95,
+  "reasons": [
+    "Hard rule fomc_day: FOMC decision today 14:00 ET (statement + press conference), hike widely expected; the add-on's 10:00-12:00 window sits in the pre-decision positioning. Premarket SPY 722.54 (-0.25%), VIX 21.8, regime down/vix>=20. No dated overnight news found for 12-09. GLD momentum sleeve runs regardless (mechanical)."
+  ],
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/2026-december.htm https://uk.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-5023048"
+  ],
+  "decided_at": "2026-12-09T08:21:13.199549-05:00"
+}
