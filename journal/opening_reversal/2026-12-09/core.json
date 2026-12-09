@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-09",
+  "run_at": "2026-12-09T15:45:00.000464-05:00",
+  "equity": 100531.7,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0322,
+    "DBC": 0.046,
+    "GLD": 0.0434,
+    "HYG": 0.1345,
+    "IEF": 0.0757,
+    "IWM": 0.0218,
+    "QQQ": 0.115,
+    "RSP": 0.0484,
+    "SPY": 0.1632,
+    "SVXY": 0.0133,
+    "TLT": 0.0516,
+    "UUP": 0.0608,
+    "XLK": 0.0375
+  },
+  "targets_usd": {
+    "IBIT": 3238.42,
+    "DBC": 4625.14,
+    "IAU": 4359.97,
+    "HYG": 13522.84,
+    "IEF": 7614.48,
+    "IWM": 2187.42,
+    "QQQ": 11565.06,
+    "RSP": 4862.68,
+    "SPY": 16407.7,
+    "SVXY": 1333.29,
+    "TLT": 5190.76,
+    "UUP": 6111.8,
+    "XLK": 3771.11
+  },
+  "gross_exposure": 0.843,
+  "orders": [
+    {
+      "symbol": "IEF",
+      "side": "sell",
+      "qty": 3,
+      "est_usd": 273.94
+    },
+    {
+      "symbol": "TLT",
+      "side": "sell",
+      "qty": 5,
+      "est_usd": 405.75
+    },
+    {
+      "symbol": "IAU",
+      "side": "buy",
+      "qty": 11,
+      "est_usd": 791.23
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "IEF",
+      "side": "sell",
+      "qty": 3,
+      "filled_qty": 3.0,
+      "attempts": [
+        {
+          "id": "9f99d435-c715-40b6-9fe8-f72bb514561e",
+          "status": "filled",
+          "filled_qty": 3.0,
+          "avg_price": "91.31"
+        }
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "side": "sell",
+      "qty": 5,
+      "filled_qty": 5.0,
+      "attempts": [
+        {
+          "id": "24ee0013-8aa7-433a-9bb4-cc2f748a7d53",
+          "status": "filled",
+          "filled_qty": 5.0,
+          "avg_price": "81.13"
+        }
+      ]
+    },
+    {
+      "symbol": "IAU",
+      "side": "buy",
+      "qty": 11,
+      "filled_qty": 11.0,
+      "attempts": [
+        {
+          "id": "d59ca1db-45f8-44d9-adec-102cb9affc08",
+          "status": "filled",
+          "filled_qty": 11.0,
+          "avg_price": "71.98"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
