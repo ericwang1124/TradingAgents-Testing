@@ -23,6 +23,14 @@
       "time": "09:46:04",
       "msg": "anchor",
       "anchor": 347.075
+    },
+    {
+      "time": "10:01:04",
+      "msg": "check",
+      "slot": 30,
+      "price": 347.66,
+      "z": 0.91,
+      "pos": 0
     }
   ],
   "trades": [],
@@ -59,7 +67,7 @@
     "entry_slot": null,
     "stop_id": null,
     "cooldown_until": -1,
-    "last_slot": 15,
+    "last_slot": 43,
     "n_orders": 1
   },
   "pnl_usd": 0
