@@ -18,6 +18,11 @@
       "time": "09:44:05",
       "msg": "GLD position found at the start of the day; closing it",
       "qty": 13
+    },
+    {
+      "time": "09:46:04",
+      "msg": "anchor",
+      "anchor": 347.075
     }
   ],
   "trades": [],
@@ -45,7 +50,7 @@
       "2026-12-07",
       "2026-12-08"
     ],
-    "anchor": null,
+    "anchor": 347.075,
     "pos": 0,
     "entry_sign": 0,
     "qty": 0,
@@ -54,8 +59,8 @@
     "entry_slot": null,
     "stop_id": null,
     "cooldown_until": -1,
-    "last_slot": -1,
-    "n_orders": 0
+    "last_slot": 15,
+    "n_orders": 1
   },
   "pnl_usd": 0
 }
