@@ -25,6 +25,12 @@ from . import journal
 from .alpaca_trading import AlpacaClient
 
 WEIGHTS_PATH = Path(__file__).with_name("core_weights.json")
+# Signal series -> the instrument the core actually holds, on top of cp.LIVE_TICKER. Gold is held
+# through IAU so that GLD belongs to the intraday GLD momentum sleeve alone (gld_momentum.py): the
+# sleeve goes long and short GLD during the day, and a shared symbol would net the two books in one
+# broker position. The signal still uses GLD's price; GLD is left out of the prices the core plans
+# orders with, so the core never touches a GLD position.
+EXEC_TICKER = {"GLD": "IAU"}
 MIN_TRADE_USD = 250.0
 EXEC_BEFORE_CLOSE = timedelta(minutes=15)   # send orders this long before the session's close
 LATEST_SEND = timedelta(minutes=2)          # too late to trade if closer to the close than this
@@ -95,6 +101,46 @@ def target_exposures(hist: Dict[str, pd.DataFrame], today: date, today_prices: D
     gross = E.abs().sum()
     lev = min(cp.LEVERAGE, cp.MAX_GROSS / gross) if gross > 0 else 0.0
     return (E * lev).clip(lower=0.0)
+
+
+def exec_targets(exposures: pd.Series, equity: float) -> Dict[str, float]:
+    """Exposure per signal series -> dollar target per held instrument."""
+    out: Dict[str, float] = {}
+    for t, v in exposures.items():
+        if v > 1e-4:
+            sym = cp.LIVE_TICKER.get(t, t)
+            sym = EXEC_TICKER.get(sym, sym)
+            out[sym] = out.get(sym, 0.0) + float(v * equity)
+    return out
+
+
+def swap_to_exec_tickers(day: date, client: Optional[AlpacaClient] = None, tif: str = "opg",
+                         dry_run: bool = False) -> dict:
+    """One-off migration when EXEC_TICKER gains an entry: move a core holding of the signal ETF
+    (GLD) into the held instrument (IAU) at equal value. Refuses once the GLD sleeve has a journal
+    day, since from then on any GLD position is the sleeve's, not the core's."""
+    client = client or AlpacaClient()
+    if any(journal.read(d, "gld_momentum") for d in journal.journal_days()):
+        raise SystemExit("The GLD sleeve is already running; a GLD position is not the core's to swap.")
+    held = {p["symbol"]: float(p["qty"]) for p in client.positions() if p.get("asset_class") == "us_equity"}
+    prices = client.latest_prices(sorted(set(EXEC_TICKER) | set(EXEC_TICKER.values())))
+    rec = {"date": day.isoformat(), "tif": tif, "dry_run": dry_run, "legs": []}
+    for src, dst in EXEC_TICKER.items():
+        q = int(math.floor(held.get(src, 0.0)))
+        if q <= 0:
+            continue
+        q_dst = int(q * prices[src] // prices[dst])
+        leg = {"sell": {"symbol": src, "qty": q, "ref_price": prices[src]},
+               "buy": {"symbol": dst, "qty": q_dst, "ref_price": prices[dst]}}
+        if not dry_run:
+            leg["sell"]["order"] = client.submit_order(src, q, "sell", time_in_force=tif,
+                                                       client_order_id=f"core-swap-{day:%Y%m%d}-{src}")["id"]
+            if q_dst > 0:
+                leg["buy"]["order"] = client.submit_order(dst, q_dst, "buy", time_in_force=tif,
+                                                          client_order_id=f"core-swap-{day:%Y%m%d}-{dst}")["id"]
+        rec["legs"].append(leg)
+    journal.write(day, "core_swap", rec)
+    return rec
 
 
 def plan_orders(targets_usd: Dict[str, float], current_qty: Dict[str, float], prices: Dict[str, float]) -> List[dict]:
@@ -168,16 +214,16 @@ def rebalance(day: date, client: Optional[AlpacaClient] = None, dry_run: bool = 
     next_sessions = [date.fromisoformat(c["date"]) for c in cal[1:]]
     weights = load_weights()
     hist = _history_yahoo()
-    live_syms = sorted({cp.LIVE_TICKER.get(t, t) for t in cp.UNIVERSE if t not in ("BIL",)})
+    live_syms = sorted({cp.LIVE_TICKER.get(t, t) for t in cp.UNIVERSE if t not in ("BIL",)} | set(EXEC_TICKER.values()))
     prices = client.latest_prices(live_syms)
     today_prices = {t: prices[cp.LIVE_TICKER.get(t, t)] for t in cp.UNIVERSE if cp.LIVE_TICKER.get(t, t) in prices
                     and t not in cp.LIVE_TICKER}
     E = target_exposures(hist, day, today_prices, next_sessions, weights)
     acct = client.account()
     equity = float(acct["equity"]) * CORE_FRACTION
-    targets = {cp.LIVE_TICKER.get(t, t): float(v * equity) for t, v in E.items() if v > 1e-4}
+    targets = exec_targets(E, equity)
     positions = {p["symbol"]: float(p["qty"]) for p in client.positions() if p.get("asset_class") == "us_equity"}
-    orders = plan_orders(targets, positions, prices)
+    orders = plan_orders(targets, positions, {k: v for k, v in prices.items() if k not in EXEC_TICKER})
     rec = {"date": day.isoformat(), "run_at": now.isoformat(), "equity": equity, "order_type": "market",
            "exposures": {k: round(float(v), 4) for k, v in E.items() if v > 1e-4},
            "targets_usd": {k: round(v, 2) for k, v in targets.items()},

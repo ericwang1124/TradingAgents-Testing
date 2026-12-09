@@ -122,11 +122,13 @@ class AlpacaClient:
     # --- orders / positions --------------------------------------------------------------------
     def submit_order(self, symbol: str, qty: float, side: str, order_type: str = "market",
                      limit_price: Optional[float] = None, client_order_id: Optional[str] = None,
-                     time_in_force: str = "day") -> dict:
-        """``time_in_force="cls"`` = market-on-close (whole shares only)."""
+                     time_in_force: str = "day", stop_price: Optional[float] = None) -> dict:
+        """``time_in_force="cls"`` = market-on-close, ``"opg"`` = market-on-open (whole shares only)."""
         body = {"symbol": symbol, "qty": str(qty), "side": side, "type": order_type, "time_in_force": time_in_force}
         if limit_price is not None:
             body["limit_price"] = f"{limit_price:.2f}"
+        if stop_price is not None:
+            body["stop_price"] = f"{stop_price:.2f}"
         if client_order_id:
             body["client_order_id"] = client_order_id
         return self._trade("POST", "/v2/orders", json=body)

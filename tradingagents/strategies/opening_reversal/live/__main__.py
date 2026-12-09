@@ -7,6 +7,9 @@ Current framework (paper):
   addon        10:00 high-efficiency open continuation, long SPY, out at 11:55 (only on GO)
   core         end-of-day rebalance of the core ETF portfolio with market-on-close orders
   core-weights yearly refit of the core strategy weights (saved to core_weights.json)
+  gld-momentum intraday GLD momentum sleeve (long or short GLD, every full session); prints
+               CONTINUE (run it again) or DONE. --flatten: 15:57 safety close for the close routine
+  core-swap    one-off: move the core's GLD into IAU (core_rebalance.EXEC_TICKER); --tif opg|day
   evaluate     shadow outcomes (add-on and fade) for journal days + SUMMARY.md
 Legacy (fade strategy, kept for shadow logging only):
   run, flatten, stats
@@ -51,6 +54,14 @@ def main(argv=None) -> None:
     cw.add_argument("--year", type=int, default=None)
     wu = sub.add_parser("wait-until")
     wu.add_argument("hhmm", help="e.g. 09:57 (America/New_York)")
+    gm = sub.add_parser("gld-momentum")
+    gm.add_argument("--date", type=date.fromisoformat, default=None)
+    gm.add_argument("--dry-run", action="store_true", help="signals and journal (gld_momentum_dry), no orders")
+    gm.add_argument("--flatten", action="store_true", help="wait until 15:57, cancel sleeve orders, close any GLD")
+    gm.add_argument("--max-minutes", type=float, default=None)
+    cs = sub.add_parser("core-swap")
+    cs.add_argument("--tif", choices=["opg", "day"], default="opg")
+    cs.add_argument("--dry-run", action="store_true")
     args = p.parse_args(argv)
     day = getattr(args, "date", None) or _today()
 
@@ -114,6 +125,14 @@ def main(argv=None) -> None:
         from .core_rebalance import save_weights
 
         print(json.dumps(save_weights(args.year or day.year), indent=2))
+    elif args.cmd == "gld-momentum":
+        from .gld_momentum import MAX_RUN_MIN, run as gld_run
+
+        print(gld_run(day, dry_run=args.dry_run, max_minutes=args.max_minutes or MAX_RUN_MIN, flatten=args.flatten))
+    elif args.cmd == "core-swap":
+        from .core_rebalance import swap_to_exec_tickers
+
+        print(json.dumps(swap_to_exec_tickers(day, tif=args.tif, dry_run=args.dry_run), indent=2, default=str))
     elif args.cmd == "wait-until":
         import time as _t
 

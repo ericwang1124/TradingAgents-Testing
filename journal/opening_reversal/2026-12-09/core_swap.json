@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "tif": "opg",
+  "dry_run": false,
+  "legs": [
+    {
+      "sell": {
+        "symbol": "GLD",
+        "qty": 13,
+        "ref_price": 344.62,
+        "order": "57628a21-fa44-428c-a015-a71243a25b7c"
+      },
+      "buy": {
+        "symbol": "IAU",
+        "qty": 63,
+        "ref_price": 70.6,
+        "order": "df5217c9-711a-4bff-a975-7ddc37e11950"
+      }
+    }
+  ]
+}

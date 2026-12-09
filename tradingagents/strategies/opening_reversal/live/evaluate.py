@@ -48,6 +48,13 @@ def evaluate_pending(today: date, force: bool = False, include_today: bool = Fal
             continue
         journal.write(day, "evaluation", shadow_outcomes(day))
         done.append(day)
+    # GLD sleeve: model result on SIP bars, for days strictly before today (its exit is at 15:55,
+    # and SIP bars of the last 15 minutes are not available to the free plan right after the close)
+    from .gld_momentum import shadow as gld_shadow
+
+    for day in journal.journal_days():
+        if day < today and journal.read(day, "gld_momentum") and (force or not journal.read(day, "gld_shadow")):
+            journal.write(day, "gld_shadow", gld_shadow(day))
     write_summary()
     return done
 
@@ -62,6 +69,7 @@ def summary_table() -> pd.DataFrame:
         core = journal.read(day, "core") or {}
         lp = journal.read(day, "leaps") or {}
         lsig, lent = lp.get("signal") or {}, lp.get("entry") or {}
+        gm, gs = journal.read(day, "gld_momentum") or {}, journal.read(day, "gld_shadow") or {}
         rows.append({
             "date": day.isoformat(),
             "decision": d.get("decision", "—"),
@@ -79,6 +87,9 @@ def summary_table() -> pd.DataFrame:
             "leaps_bought": int(((lent.get("order") or {}).get("filled")) or 0),
             "leaps_sold": int(sum(((x.get("order") or {}).get("filled") or 0) for x in lp.get("exits", []))),
             "leaps_open": len(lp.get("open_after") or {}) if lp else np.nan,
+            "gld_trades": len(gm.get("trades", [])) if gm else np.nan,
+            "gld_pnl_usd": gm.get("pnl_usd", np.nan) if gm else np.nan,
+            "gld_model_net_bp": gs.get("net_bp", np.nan) if gs.get("available") else np.nan,
             "fade_signal": bool(live),
             "fade_shadow_R": live["r_multiple"] if live else np.nan,
             "traded": e.get("traded", False),
@@ -107,12 +118,17 @@ def write_summary() -> None:
         return f"| {name} | {len(r)} | {r.mean():+.3f}% | {r.sum():+.2f}% |" if len(r) else f"| {name} | 0 | – | – |"
 
     fade = df[df["fade_signal"]]
+    gld = df[df["gld_trades"].notna()]
     lines = [
         "# Forward test journal — core portfolio, intraday add-on, fade (shadow)",
         "",
         f"Sessions logged: {len(df)}; add-on signal days: {len(sig)}; GO decisions: {(df['decision'] == 'GO').sum()}; "
         f"add-on trades: {int(df['addon_traded'].sum())}, P&L ${df['addon_pnl_usd'].fillna(0).sum():,.0f}; "
         f"fade shadow signals: {len(fade)}, avg {fade['fade_shadow_R'].mean() if len(fade) else float('nan'):+.2f}R",
+        "",
+        f"GLD momentum sleeve (live since 2026-12-09): {len(gld)} sessions, {int(gld['gld_trades'].sum()) if len(gld) else 0} trades, "
+        f"P&L ${gld['gld_pnl_usd'].fillna(0).sum() if len(gld) else 0:,.0f}; model on SIP bars "
+        f"{gld['gld_model_net_bp'].sum() if len(gld) else 0:+.0f} bp over {int(gld['gld_model_net_bp'].notna().sum()) if len(gld) else 0} sessions",
         "",
         "Does Claude's morning decision separate good add-on days from bad ones? (shadow return 10:00 -> 11:55, traded or not)",
         "",
