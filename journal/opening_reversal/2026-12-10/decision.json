@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.95,
+  "reasons": [
+    "Hard rules: cpi_day (Nov CPI 08:30 ET) and fomc_next_day (day after the Dec 9 FOMC decision). Premarket SPY 721.43 (-0.44% gap), VIX 20.7, regime down/vix>=20. No dated news found for 10:00-12:00. GLD sleeve runs regardless."
+  ],
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  ],
+  "decided_at": "2026-12-10T08:21:39.484376-05:00"
+}
