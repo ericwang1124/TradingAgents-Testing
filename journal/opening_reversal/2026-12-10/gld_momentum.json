@@ -82,6 +82,14 @@
       "price": 340.46,
       "z": -2.09,
       "pos": -1
+    },
+    {
+      "time": "13:01:04",
+      "msg": "check",
+      "slot": 210,
+      "price": 340.62,
+      "z": -1.86,
+      "pos": -1
     }
   ],
   "trades": [],
@@ -118,7 +126,7 @@
     "entry_slot": 32,
     "stop_id": "8424dc84-c3ce-4faa-92cf-8ed32c170623",
     "cooldown_until": -1,
-    "last_slot": 209,
+    "last_slot": 210,
     "n_orders": 2
   },
   "pnl_usd": 0
