@@ -42,6 +42,14 @@
       "side": "buy",
       "qty": 291,
       "stop": 345.33
+    },
+    {
+      "time": "10:31:04",
+      "msg": "check",
+      "slot": 60,
+      "price": 342.73,
+      "z": -2.13,
+      "pos": -1
     }
   ],
   "trades": [],
@@ -78,7 +86,7 @@
     "entry_slot": 32,
     "stop_id": "8424dc84-c3ce-4faa-92cf-8ed32c170623",
     "cooldown_until": -1,
-    "last_slot": 55,
+    "last_slot": 60,
     "n_orders": 2
   },
   "pnl_usd": 0
