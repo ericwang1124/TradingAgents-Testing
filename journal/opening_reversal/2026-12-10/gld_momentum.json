@@ -5,7 +5,7 @@
     "notional_x_equity": 1.0,
     "symbol": "GLD"
   },
-  "status": "running",
+  "status": "done",
   "dry_run": false,
   "events": [
     {
