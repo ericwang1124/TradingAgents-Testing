@@ -130,9 +130,38 @@
       "price": 338.765,
       "z": -1.95,
       "pos": -1
+    },
+    {
+      "time": "15:55:48",
+      "msg": "exit",
+      "side": "short",
+      "qty": 291,
+      "entry_price": 343.433402,
+      "entry_time": "2026-12-10T15:03:08.963479306Z",
+      "entry_slot": 32,
+      "exit_price": 338.286461,
+      "exit_time": "2026-12-10T20:55:47.208121146Z",
+      "exit_slot": 384,
+      "exit_reason": "15:55 flat",
+      "pnl_usd": 1497.76,
+      "ret_pct": 1.499
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "side": "short",
+      "qty": 291,
+      "entry_price": 343.433402,
+      "entry_time": "2026-12-10T15:03:08.963479306Z",
+      "entry_slot": 32,
+      "exit_price": 338.286461,
+      "exit_time": "2026-12-10T20:55:47.208121146Z",
+      "exit_slot": 384,
+      "exit_reason": "15:55 flat",
+      "pnl_usd": 1497.76,
+      "ret_pct": 1.499
+    }
+  ],
   "state": {
     "sigma1": 0.0005297260358871446,
     "sigma_days": [
@@ -158,16 +187,16 @@
       "2026-12-09"
     ],
     "anchor": 345.335,
-    "pos": -1,
-    "entry_sign": -1,
-    "qty": 291,
-    "entry_price": 343.433402,
-    "entry_time": "2026-12-10T15:03:08.963479306Z",
-    "entry_slot": 32,
-    "stop_id": "8424dc84-c3ce-4faa-92cf-8ed32c170623",
-    "cooldown_until": -1,
-    "last_slot": 379,
-    "n_orders": 2
+    "pos": 0,
+    "entry_sign": 0,
+    "qty": 0,
+    "entry_price": null,
+    "entry_time": null,
+    "entry_slot": null,
+    "stop_id": null,
+    "cooldown_until": 386,
+    "last_slot": 384,
+    "n_orders": 3
   },
-  "pnl_usd": 0
+  "pnl_usd": 1497.76
 }
