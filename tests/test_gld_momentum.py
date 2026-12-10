@@ -1,3 +1,4 @@
+import copy
 from datetime import date
 
 import numpy as np
@@ -124,6 +125,35 @@ def test_sleeve_enters_short_with_stop_then_exits_through_the_anchor(monkeypatch
     assert s.st.pos == 0 and c.qty == 0 and s.st.cooldown_until == 34
     t = s.rec["trades"][0]
     assert t["side"] == "short" and t["pnl_usd"] == pytest.approx((closes[30] - 400.5) * qty, abs=0.01)
+
+
+def test_flatten_keeps_the_exit_the_intraday_run_wrote_while_it_slept(monkeypatch):
+    # The close routine starts the flatten safety net while the intraday run still holds the position;
+    # the intraday run then exits at 15:55 and writes the journal. The flatten's write at 15:57 must
+    # not replace that with the state it read at start.
+    store = {}
+    monkeypatch.setattr(gm.journal, "read", lambda day, name: copy.deepcopy(store.get(name)))
+    monkeypatch.setattr(gm.journal, "write", lambda day, name, rec: store.__setitem__(name, copy.deepcopy(rec)))
+    day = date(2026, 12, 10)
+    c = _Client({})
+    c.calendar = lambda a, b: [{"date": day.isoformat(), "close": "16:00"}]
+    c.orders = lambda after, status="open": []
+    intraday = gm.Sleeve(day, client=c)
+    intraday.st.pos, intraday.st.entry_sign, intraday.st.qty, intraday.st.entry_price = -1, -1, 10, 100.0
+    intraday.save()
+
+    safety = gm.Sleeve(day, client=c)                     # reads pos=-1, then sleeps until 15:57
+
+    def intraday_exits_meanwhile(_until):
+        intraday.st.pos = 0
+        intraday.rec["trades"].append({"side": "short", "pnl_usd": 20.0})
+        intraday.save()
+
+    monkeypatch.setattr(gm, "_sleep_until", intraday_exits_meanwhile)
+    assert safety.flatten() == "DONE"
+    rec = store["gld_momentum"]
+    assert rec["trades"] == [{"side": "short", "pnl_usd": 20.0}] and rec["pnl_usd"] == 20.0
+    assert rec["state"]["pos"] == 0 and rec["status"] == "done" and c.orders_sent == []
 
 
 def test_core_holds_gold_through_iau_and_never_plans_gld_orders():

@@ -145,6 +145,12 @@
       "exit_reason": "15:55 flat",
       "pnl_usd": 1497.76,
       "ret_pct": 1.499
+    },
+    {
+      "time": "15:57:00",
+      "msg": "flatten check",
+      "canceled_orders": 0,
+      "gld_qty_before": 0
     }
   ],
   "trades": [

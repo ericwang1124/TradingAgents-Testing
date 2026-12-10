@@ -176,6 +176,13 @@ class Sleeve:
             "pnl_usd": 0.0}
         self.st = State(**self.rec["state"])
 
+    def reload(self) -> None:
+        """Re-read the journal, picking up what another process (the intraday run) wrote meanwhile."""
+        rec = journal.read(self.day, self.name)
+        if rec:
+            self.rec = rec
+            self.st = State(**rec["state"])
+
     # --- bookkeeping ---------------------------------------------------------------------
     def save(self) -> None:
         self.rec["state"] = asdict(self.st)
@@ -403,6 +410,9 @@ class Sleeve:
         if self.session_ok():
             return "DONE"
         _sleep_until(pd.Timestamp(datetime.combine(self.day, FLATTEN_AT), tz=NY))
+        # The intraday run keeps writing the journal while this process sleeps (it usually closes the
+        # position at 15:55); start from its latest state, or the write below would erase its exit.
+        self.reload()
         n = self.cancel_open_sleeve_orders()
         left = self.held_qty()
         if left != 0:
