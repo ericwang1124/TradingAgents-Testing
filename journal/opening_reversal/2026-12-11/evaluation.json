@@ -1,0 +1,16 @@
+{
+  "available": true,
+  "gap_pct": -0.077,
+  "addon": {
+    "available": true,
+    "open": 702.88,
+    "p10": 702.4,
+    "direction": -1.0,
+    "efficiency": 0.03501094091903959,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": false
+  },
+  "live_signal": null,
+  "original_rules": null
+}
