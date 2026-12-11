@@ -18,6 +18,22 @@
       "time": "09:46:04",
       "msg": "anchor",
       "anchor": 340.09
+    },
+    {
+      "time": "10:01:09",
+      "msg": "entry",
+      "side": "short",
+      "qty": 297,
+      "price": 337.748586,
+      "z": -3.31,
+      "anchor": 340.09
+    },
+    {
+      "time": "10:01:09",
+      "msg": "protective stop placed",
+      "side": "buy",
+      "qty": 297,
+      "stop": 340.09
     }
   ],
   "trades": [],
@@ -46,16 +62,16 @@
       "2026-12-10"
     ],
     "anchor": 340.09,
-    "pos": 0,
-    "entry_sign": 0,
-    "qty": 0,
-    "entry_price": null,
-    "entry_time": null,
-    "entry_slot": null,
-    "stop_id": null,
+    "pos": -1,
+    "entry_sign": -1,
+    "qty": 297,
+    "entry_price": 337.748586,
+    "entry_time": "2026-12-11T15:01:07.741591477Z",
+    "entry_slot": 30,
+    "stop_id": "6f5bfd07-3b0d-4848-b62c-7b64929f8764",
     "cooldown_until": -1,
-    "last_slot": 29,
-    "n_orders": 0
+    "last_slot": 30,
+    "n_orders": 2
   },
   "pnl_usd": 0
 }
