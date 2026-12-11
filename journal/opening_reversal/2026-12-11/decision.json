@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-11",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule; no scheduled US data or Fed event found for 10:00-12:00 ET (CPI was 12-10, prelim Michigan was 12-04). SPY fell 2.9% on 12-10 and VIX is 26 (regime down/vix>=20) - elevated volatility but no overnight shock or event that justifies overriding the default. Russell reconstitution affects the close, not the add-on window."
+  ],
+  "sources": [
+    "https://www.bls.gov/schedule/2026/home.htm"
+  ],
+  "decided_at": "2026-12-11T08:21:16.270158-05:00"
+}
