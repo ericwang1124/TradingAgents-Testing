@@ -5,7 +5,7 @@
     "notional_x_equity": 1.0,
     "symbol": "GLD"
   },
-  "status": "running",
+  "status": "done",
   "dry_run": false,
   "events": [
     {
@@ -187,7 +187,7 @@
     "entry_slot": null,
     "stop_id": null,
     "cooldown_until": 112,
-    "last_slot": 374,
+    "last_slot": 383,
     "n_orders": 2
   },
   "pnl_usd": -704.31
