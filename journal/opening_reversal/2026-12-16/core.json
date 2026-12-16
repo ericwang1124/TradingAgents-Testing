@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-16",
+  "run_at": "2026-12-16T15:45:00.000750-05:00",
+  "equity": 99562.88,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0336,
+    "DBC": 0.0448,
+    "GLD": 0.0406,
+    "HYG": 0.1345,
+    "IEF": 0.0772,
+    "IWM": 0.0208,
+    "QQQ": 0.1066,
+    "RSP": 0.0447,
+    "SPY": 0.1465,
+    "SVXY": 0.0128,
+    "TLT": 0.052,
+    "UUP": 0.0546,
+    "XLK": 0.0371
+  },
+  "targets_usd": {
+    "IBIT": 3343.86,
+    "DBC": 4460.31,
+    "IAU": 4045.99,
+    "HYG": 13390.29,
+    "IEF": 7688.75,
+    "IWM": 2067.87,
+    "QQQ": 10615.08,
+    "RSP": 4453.45,
+    "SPY": 14582.01,
+    "SVXY": 1269.48,
+    "TLT": 5181.93,
+    "UUP": 5440.38,
+    "XLK": 3692.38
+  },
+  "gross_exposure": 0.806,
+  "orders": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "est_usd": 640.53
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 1,
+      "est_usd": 697.09
+    },
+    {
+      "symbol": "UUP",
+      "side": "sell",
+      "qty": 17,
+      "est_usd": 518.59
+    },
+    {
+      "symbol": "IBIT",
+      "side": "buy",
+      "qty": 13,
+      "est_usd": 321.49
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "filled_qty": 1.0,
+      "attempts": [
+        {
+          "id": "49109b2a-594a-401a-a839-fd2515646325",
+          "status": "filled",
+          "filled_qty": 1.0,
+          "avg_price": "640.56"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 1,
+      "filled_qty": 1.0,
+      "attempts": [
+        {
+          "id": "b3da8633-bc5c-4e6a-9bd7-90d2b2988d12",
+          "status": "filled",
+          "filled_qty": 1.0,
+          "avg_price": "697.12"
+        }
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "side": "sell",
+      "qty": 17,
+      "filled_qty": 17.0,
+      "attempts": [
+        {
+          "id": "c55d1e40-a78a-4593-ab7d-44c14dd48b92",
+          "status": "filled",
+          "filled_qty": 17.0,
+          "avg_price": "30.5"
+        }
+      ]
+    },
+    {
+      "symbol": "IBIT",
+      "side": "buy",
+      "qty": 13,
+      "filled_qty": 13.0,
+      "attempts": [
+        {
+          "id": "4a419aee-b353-46af-b50e-49134fdea5f2",
+          "status": "filled",
+          "filled_qty": 13.0,
+          "avg_price": "24.74"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
