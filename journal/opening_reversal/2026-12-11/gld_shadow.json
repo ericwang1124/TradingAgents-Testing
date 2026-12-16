@@ -1,0 +1,14 @@
+{
+  "available": true,
+  "sigma1": 0.0005448911732482171,
+  "anchor": 340.05,
+  "trades": [
+    {
+      "side": "short",
+      "entry_slot": 31,
+      "exit_slot": 111,
+      "net_bp": -67.5
+    }
+  ],
+  "net_bp": -67.5
+}
