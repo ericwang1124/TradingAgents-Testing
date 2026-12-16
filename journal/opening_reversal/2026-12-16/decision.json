@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule. Nov retail sales at 08:30 is before the open; 10:00 releases (NAHB, business inventories) are second-tier; S&P Global PMI 09:45; Bowman 09:00. No overnight shock found. Regime down: SPY -1.28% yesterday, -4.95% over 5 days, 7.7% below SMA50 - elevated volatility but no concrete event in 10:00-12:00, so default GO at full size."
+  ],
+  "sources": [
+    "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026 https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+  ],
+  "decided_at": "2026-12-16T08:21:33.880677-05:00"
+}
