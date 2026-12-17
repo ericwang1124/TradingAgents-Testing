@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule. Jobless claims, Philly Fed, export prices and housing starts are at 08:30, before the open; ECB decision is due before the US open; only Pending Home Sales at 10:00 (second-tier). No Fed speaker found for 10:00-12:00, no overnight shock found. Regime down/vix>=20 (VIX 23.8, SPY -3.9% over 5 days, +1.1% yesterday) - elevated volatility but no concrete event, so default GO at full size."
+  ],
+  "sources": [
+    "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026 https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+  ],
+  "decided_at": "2026-12-17T08:21:06.661584-05:00"
+}

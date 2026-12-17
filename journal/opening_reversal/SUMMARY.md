@@ -2,7 +2,7 @@
 
 Sessions logged: 21; add-on signal days: 4; GO decisions: 12; add-on trades: 0, P&L $0; fade shadow signals: 10, avg -0.28R
 
-GLD momentum sleeve (live since 2026-12-09): 4 sessions, 2 trades, P&L $793; model on SIP bars +13 bp over 3 sessions
+GLD momentum sleeve (live since 2026-12-09): 4 sessions, 2 trades, P&L $793; model on SIP bars +13 bp over 4 sessions
 
 Does Claude's morning decision separate good add-on days from bad ones? (shadow return 10:00 -> 11:55, traded or not)
 
@@ -34,4 +34,4 @@ Does Claude's morning decision separate good add-on days from bad ones? (shadow 
 | 2026-12-09 | NO_GO      |         0.95 | down/vix>=20  |               0.40 | True           |                -0.45 | False          |             nan |         0.84 |             3 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |             -68.50 | True          |           -1.03 | False    |             nan |
 | 2026-12-10 | NO_GO      |         0.95 | down/vix>=20  |               0.21 | False          |               nan    | False          |             nan |         0.89 |             2 |               0 | False          |              0 |            0 |         0.00 |         1.00 |       1497.76 |             148.70 | True          |           -1.02 | False    |             nan |
 | 2026-12-11 | GO         |         0.50 | down/vix>=20  |               0.04 | False          |               nan    | False          |             nan |         0.81 |             1 |               0 | False          |              0 |            0 |         0.00 |         1.00 |       -704.31 |             -67.50 | False         |          nan    | False    |             nan |
-| 2026-12-16 | GO         |         0.50 | down/None     |               0.26 | False          |               nan    | False          |             nan |         0.81 |             4 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |             nan    | False         |          nan    | False    |             nan |
+| 2026-12-16 | GO         |         0.50 | down/None     |               0.26 | False          |               nan    | False          |             nan |         0.81 |             4 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | False         |          nan    | False    |             nan |
