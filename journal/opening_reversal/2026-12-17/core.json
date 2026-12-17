@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-17",
+  "run_at": "2026-12-17T15:45:00.001686-05:00",
+  "equity": 102160.88,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0327,
+    "DBC": 0.043,
+    "GLD": 0.0415,
+    "HYG": 0.1427,
+    "IEF": 0.0805,
+    "IWM": 0.0206,
+    "QQQ": 0.1005,
+    "RSP": 0.044,
+    "SPY": 0.0773,
+    "SVXY": 0.0126,
+    "TLT": 0.0543,
+    "UUP": 0.0544,
+    "XLK": 0.0364
+  },
+  "targets_usd": {
+    "IBIT": 3342.21,
+    "DBC": 4389.57,
+    "IAU": 4242.57,
+    "HYG": 14581.91,
+    "IEF": 8223.8,
+    "IWM": 2100.5,
+    "QQQ": 10267.8,
+    "RSP": 4499.52,
+    "SPY": 7901.14,
+    "SVXY": 1285.68,
+    "TLT": 5544.7,
+    "UUP": 5555.08,
+    "XLK": 3721.75
+  },
+  "gross_exposure": 0.741,
+  "orders": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "est_usd": 665.31
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 9,
+      "est_usd": 6456.69
+    },
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": 2,
+      "est_usd": 329.57
+    },
+    {
+      "symbol": "HYG",
+      "side": "buy",
+      "qty": 13,
+      "est_usd": 991.31
+    },
+    {
+      "symbol": "IEF",
+      "side": "buy",
+      "qty": 6,
+      "est_usd": 547.26
+    },
+    {
+      "symbol": "TLT",
+      "side": "buy",
+      "qty": 4,
+      "est_usd": 322.62
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "filled_qty": 1.0,
+      "attempts": [
+        {
+          "id": "c535c732-deaf-4266-b50f-0ec8abf1a644",
+          "status": "filled",
+          "filled_qty": 1.0,
+          "avg_price": "665.27"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "qty": 9,
+      "filled_qty": 9.0,
+      "attempts": [
+        {
+          "id": "e6be24c4-f9df-4001-9db7-88f3ec20f41d",
+          "status": "filled",
+          "filled_qty": 9.0,
+          "avg_price": "717.274444"
+        }
+      ]
+    },
+    {
+      "symbol": "XLK",
+      "side": "sell",
+      "qty": 2,
+      "filled_qty": 2.0,
+      "attempts": [
+        {
+          "id": "413cc771-792f-43d6-8af4-ffa8187234ca",
+          "status": "filled",
+          "filled_qty": 2.0,
+          "avg_price": "164.755"
+        }
+      ]
+    },
+    {
+      "symbol": "HYG",
+      "side": "buy",
+      "qty": 13,
+      "filled_qty": 13.0,
+      "attempts": [
+        {
+          "id": "443adca9-19c4-41c3-b0f3-d1b63ec4bb01",
+          "status": "filled",
+          "filled_qty": 13.0,
+          "avg_price": "76.26"
+        }
+      ]
+    },
+    {
+      "symbol": "IEF",
+      "side": "buy",
+      "qty": 6,
+      "filled_qty": 6.0,
+      "attempts": [
+        {
+          "id": "eaee6b67-f579-4d80-9dd5-55b44b187122",
+          "status": "filled",
+          "filled_qty": 6.0,
+          "avg_price": "91.22"
+        }
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "side": "buy",
+      "qty": 4,
+      "filled_qty": 4.0,
+      "attempts": [
+        {
+          "id": "467a84c2-eac8-41ab-abb1-9d45ed0a33f2",
+          "status": "filled",
+          "filled_qty": 4.0,
+          "avg_price": "80.66"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
