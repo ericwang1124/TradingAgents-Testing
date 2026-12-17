@@ -20,6 +20,13 @@
       "price": 710.43,
       "qty": 212,
       "status": "filled"
+    },
+    {
+      "time": "2026-12-17T16:55:02.071783066Z",
+      "msg": "exit",
+      "price": 715.883679,
+      "status": "filled",
+      "pnl_usd": 1156.18
     }
   ],
   "signal": {
@@ -41,5 +48,12 @@
     "qty": 212,
     "time": "2026-12-17T15:00:13.590278797Z",
     "status": "filled"
-  }
+  },
+  "exit_fill": {
+    "price": 715.883679,
+    "time": "2026-12-17T16:55:02.071783066Z",
+    "status": "filled"
+  },
+  "pnl_usd": 1156.18,
+  "return_pct": 0.768
 }
