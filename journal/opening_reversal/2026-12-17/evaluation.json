@@ -1,0 +1,17 @@
+{
+  "available": true,
+  "gap_pct": 1.264,
+  "addon": {
+    "available": true,
+    "open": 704.91,
+    "p10": 710.82,
+    "direction": 1.0,
+    "efficiency": 0.6300774003709928,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": true,
+    "return_pct": 0.709
+  },
+  "live_signal": null,
+  "original_rules": null
+}
