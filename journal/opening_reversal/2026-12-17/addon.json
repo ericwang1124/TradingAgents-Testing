@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "dry_run": false,
+  "traded": true,
+  "events": [
+    {
+      "time": "10:00:05",
+      "msg": "signal",
+      "open": 704.89,
+      "p10": 710.9,
+      "direction": 1.0,
+      "efficiency": 0.6034136546184707,
+      "bars": 30,
+      "threshold": 0.2307692307692027,
+      "take": true
+    },
+    {
+      "time": "2026-12-17T15:00:13.590278797Z",
+      "msg": "entry filled",
+      "price": 710.43,
+      "qty": 212,
+      "status": "filled"
+    }
+  ],
+  "signal": {
+    "open": 704.89,
+    "p10": 710.9,
+    "direction": 1.0,
+    "efficiency": 0.6034136546184707,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": true
+  },
+  "plan": {
+    "qty": 212,
+    "ref_price": 710.49,
+    "notional": 150623.88
+  },
+  "entry_fill": {
+    "price": 710.43,
+    "qty": 212,
+    "time": "2026-12-17T15:00:13.590278797Z",
+    "status": "filled"
+  }
+}
