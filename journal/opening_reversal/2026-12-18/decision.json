@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rules. 10:00 ET has only the final December UMich sentiment (a revision) and the November LEI, both minor. No Fed speakers found for today. BoJ decision and Ueda presser land overnight, before the US open. Quad witching mainly affects the close, not 10:00-11:55. SPY +3.3% yesterday and regime still down/VIX>=20 (VIX 20.4), but no concrete event risk in the window, so default GO at full size."
+  ],
+  "sources": [
+    "https://stockhub.kr/en/insights/macro-weekly-20261214 https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+  ],
+  "decided_at": "2026-12-18T08:21:13.322227-05:00"
+}
