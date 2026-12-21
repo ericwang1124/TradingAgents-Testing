@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-21",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.55,
+  "reasons": [
+    "No hard rules. Light US calendar: only the Chicago Fed National Activity Index at 8:30, nothing at 10:00 ET. A possible Fed Williams CNBC interview is listed at 8:30, before the open. Big data (consumer confidence Tue 10:00, PCE Wed) is later in the week. Market calmer: S&P +1.5% Fri, VIX 17.4 (lowest close since late Oct), regime down/vix15-20. No overnight shock found, so default GO at full size."
+  ],
+  "sources": [
+    "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/ https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026 https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+  ],
+  "decided_at": "2026-12-21T08:21:12.102501-05:00"
+}
