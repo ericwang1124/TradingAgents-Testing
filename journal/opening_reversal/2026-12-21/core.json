@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-21",
+  "run_at": "2026-12-21T15:45:00.000824-05:00",
+  "equity": 102145.85,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0331,
+    "DBC": 0.0413,
+    "GLD": 0.0413,
+    "HYG": 0.1417,
+    "IEF": 0.0816,
+    "IWM": 0.0204,
+    "QQQ": 0.0988,
+    "RSP": 0.0436,
+    "SPY": 0.2119,
+    "SVXY": 0.0125,
+    "TLT": 0.0547,
+    "UUP": 0.0387,
+    "XLK": 0.0363
+  },
+  "targets_usd": {
+    "IBIT": 3382.78,
+    "DBC": 4215.72,
+    "IAU": 4219.05,
+    "HYG": 14470.27,
+    "IEF": 8336.95,
+    "IWM": 2083.97,
+    "QQQ": 10093.71,
+    "RSP": 4450.07,
+    "SPY": 21649.28,
+    "SVXY": 1274.31,
+    "TLT": 5586.29,
+    "UUP": 3952.07,
+    "XLK": 3704.66
+  },
+  "gross_exposure": 0.856,
+  "orders": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "est_usd": 676.35
+    },
+    {
+      "symbol": "SVXY",
+      "side": "sell",
+      "qty": 5,
+      "est_usd": 278.15
+    },
+    {
+      "symbol": "UUP",
+      "side": "sell",
+      "qty": 45,
+      "est_usd": 1335.83
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 18,
+      "est_usd": 13161.06
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "QQQ",
+      "side": "sell",
+      "qty": 1,
+      "filled_qty": 1.0,
+      "attempts": [
+        {
+          "id": "2bada232-c991-44c6-a5cd-54080299cacb",
+          "status": "filled",
+          "filled_qty": 1.0,
+          "avg_price": "676.17"
+        }
+      ]
+    },
+    {
+      "symbol": "SVXY",
+      "side": "sell",
+      "qty": 5,
+      "filled_qty": 5.0,
+      "attempts": [
+        {
+          "id": "4d8d469f-f4a9-4d69-b845-74263876c69a",
+          "status": "filled",
+          "filled_qty": 5.0,
+          "avg_price": "55.508"
+        }
+      ]
+    },
+    {
+      "symbol": "UUP",
+      "side": "sell",
+      "qty": 45,
+      "filled_qty": 45.0,
+      "attempts": [
+        {
+          "id": "dd8e74bd-4ea2-4c22-80ab-30d3d6d2c1dd",
+          "status": "filled",
+          "filled_qty": 45.0,
+          "avg_price": "29.68"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 18,
+      "filled_qty": 18.0,
+      "attempts": [
+        {
+          "id": "6e06f2fb-07c9-46a9-b19b-6de7e325609a",
+          "status": "filled",
+          "filled_qty": 18.0,
+          "avg_price": "731.143333"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}

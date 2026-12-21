@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "dry_run": false,
+  "exits": [],
+  "entry": null,
+  "signal": {
+    "price": 676.225,
+    "prev_close": 677.9000244140625,
+    "return": -0.0024709018346920075,
+    "sma200": 686.7433686523437,
+    "drop": false,
+    "uptrend": false,
+    "signal": false,
+    "sessions_since_last_entry": null,
+    "open_positions": 0
+  },
+  "open_after": {}
+}
