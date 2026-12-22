@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-22",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.6,
+  "reasons": [
+    "Conference Board consumer confidence (cons 101.8 vs 103.3) and Richmond Fed both release at 10:00 ET, exactly at the add-on decision/entry time (same treatment as 11-24 / 12-01 / 12-03). Overnight tech shock: House passed chip export-control bill 331-0, Nasdaq-100 futures -1.0 to -1.2%, NVDA -4-5% premarket, S&P futures ~-0.4% -> likely gap-down open with sector-driven volatility. 20y auction at 13:00 is after the window."
+  ],
+  "sources": [
+    "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/ https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html https://thecompanychronicle.com/story/before-the-bell-december-22-2026"
+  ],
+  "decided_at": "2026-12-22T08:21:04.596209-05:00"
+}
