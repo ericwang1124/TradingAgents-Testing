@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-23",
+  "run_at": "2026-12-23T15:45:00.001685-05:00",
+  "equity": 102079.59,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0322,
+    "DBC": 0.0425,
+    "GLD": 0.043,
+    "HYG": 0.1428,
+    "IEF": 0.0828,
+    "IWM": 0.0204,
+    "QQQ": 0.0989,
+    "RSP": 0.0435,
+    "SPY": 0.2722,
+    "SVXY": 0.0125,
+    "TLT": 0.0559,
+    "UUP": 0.0386,
+    "XLK": 0.036
+  },
+  "targets_usd": {
+    "IBIT": 3283.39,
+    "DBC": 4337.74,
+    "IAU": 4386.27,
+    "HYG": 14579.13,
+    "IEF": 8453.51,
+    "IWM": 2085.29,
+    "QQQ": 10097.33,
+    "RSP": 4444.97,
+    "SPY": 27786.4,
+    "SVXY": 1272.9,
+    "TLT": 5706.82,
+    "UUP": 3939.92,
+    "XLK": 3675.52
+  },
+  "gross_exposure": 0.921,
+  "orders": [
+    {
+      "symbol": "IBIT",
+      "side": "sell",
+      "qty": 12,
+      "est_usd": 320.76
+    },
+    {
+      "symbol": "IEF",
+      "side": "buy",
+      "qty": 3,
+      "est_usd": 272.08
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 7,
+      "est_usd": 5134.01
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "IBIT",
+      "side": "sell",
+      "qty": 12,
+      "filled_qty": 12.0,
+      "attempts": [
+        {
+          "id": "7ee79d2d-8c13-40e2-82a1-440dbc5c58e7",
+          "status": "filled",
+          "filled_qty": 12.0,
+          "avg_price": "26.73"
+        }
+      ]
+    },
+    {
+      "symbol": "IEF",
+      "side": "buy",
+      "qty": 3,
+      "filled_qty": 3.0,
+      "attempts": [
+        {
+          "id": "ae130485-0609-4ee1-9e76-e5808ce2c1e1",
+          "status": "filled",
+          "filled_qty": 3.0,
+          "avg_price": "90.7"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 7,
+      "filled_qty": 7.0,
+      "attempts": [
+        {
+          "id": "64de2447-d033-4ffb-981e-bb364e884891",
+          "status": "filled",
+          "filled_qty": 7.0,
+          "avg_price": "733.417143"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
