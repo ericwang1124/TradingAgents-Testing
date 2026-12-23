@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "dry_run": false,
-  "traded": false,
+  "traded": true,
   "events": [
     {
       "time": "10:00:05",
@@ -13,6 +13,13 @@
       "bars": 30,
       "threshold": 0.2307692307692027,
       "take": true
+    },
+    {
+      "time": "2026-12-23T15:00:13.352590329Z",
+      "msg": "entry filled",
+      "price": 731.13,
+      "qty": 209,
+      "status": "filled"
     }
   ],
   "signal": {
@@ -23,5 +30,16 @@
     "bars": 30,
     "threshold": 0.2307692307692027,
     "take": true
+  },
+  "plan": {
+    "qty": 209,
+    "ref_price": 731.08,
+    "notional": 152795.72
+  },
+  "entry_fill": {
+    "price": 731.13,
+    "qty": 209,
+    "time": "2026-12-23T15:00:13.352590329Z",
+    "status": "filled"
   }
 }
