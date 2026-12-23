@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-23",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule. Only 10:00 ET release is new home sales (2nd-tier, cons 655K vs 701K), same tier as 12-18 UMich-final/LEI day which was GO 1.0. The heavy cluster (Nov PCE, Q3 GDP 3rd est, durable goods, personal income/spending) is at 8:30, before the open, so it is absorbed into the 9:30-10:00 path the signal measures. Futures calm after Tuesday's chip-curb selloff: S&P +0.1%, Dow +0.3%, Nasdaq ~flat. Half day is tomorrow (12-24), not today."
+  ],
+  "sources": [
+    "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week https://tradingeconomics.com/articles/12182026183700.htm https://longbridge.com/en/news/309588179"
+  ],
+  "decided_at": "2026-12-23T08:21:06.653823-05:00"
+}
