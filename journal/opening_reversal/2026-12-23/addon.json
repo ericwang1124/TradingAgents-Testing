@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "dry_run": false,
+  "traded": false,
+  "events": [
+    {
+      "time": "10:00:05",
+      "msg": "signal",
+      "open": 728.48,
+      "p10": 731.08,
+      "direction": 1.0,
+      "efficiency": 0.2574257425742591,
+      "bars": 30,
+      "threshold": 0.2307692307692027,
+      "take": true
+    }
+  ],
+  "signal": {
+    "open": 728.48,
+    "p10": 731.08,
+    "direction": 1.0,
+    "efficiency": 0.2574257425742591,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": true
+  }
+}
