@@ -1,16 +1,16 @@
 # Forward test journal — core portfolio, intraday add-on, fade (shadow)
 
-Sessions logged: 26; add-on signal days: 5; GO decisions: 16; add-on trades: 2, P&L $847; fade shadow signals: 11, avg -0.17R
+Sessions logged: 27; add-on signal days: 6; GO decisions: 16; add-on trades: 2, P&L $847; fade shadow signals: 11, avg -0.17R
 
-GLD momentum sleeve (live since 2026-12-09): 9 sessions, 2 trades, P&L $793; model on SIP bars +13 bp over 9 sessions
+GLD momentum sleeve (live since 2026-12-09): 10 sessions, 2 trades, P&L $793; model on SIP bars +13 bp over 9 sessions
 
 Does Claude's morning decision separate good add-on days from bad ones? (shadow return 10:00 -> 11:55, traded or not)
 
 | group | add-on signal days | avg shadow return | total |
 |---|---:|---:|---:|
 | decided GO | 1 | +0.709% | +0.71% |
-| decided NO_GO | 4 | -0.106% | -0.43% |
-| all add-on signal days | 5 | +0.057% | +0.28% |
+| decided NO_GO | 5 | -0.059% | -0.30% |
+| all add-on signal days | 6 | +0.069% | +0.41% |
 
 | date       | decision   |   confidence | regime        |   addon_efficiency | addon_signal   |   addon_shadow_ret_% | addon_traded   |   addon_pnl_usd |   core_gross |   core_orders |   core_unfilled | leaps_signal   |   leaps_bought |   leaps_sold |   leaps_open |   gld_trades |   gld_pnl_usd |   gld_model_net_bp | fade_signal   |   fade_shadow_R | traded   |   paper_pnl_usd |
 |:-----------|:-----------|-------------:|:--------------|-------------------:|:---------------|---------------------:|:---------------|----------------:|-------------:|--------------:|----------------:|:---------------|---------------:|-------------:|-------------:|-------------:|--------------:|-------------------:|:--------------|----------------:|:---------|----------------:|
@@ -40,3 +40,4 @@ Does Claude's morning decision separate good add-on days from bad ones? (shadow 
 | 2026-12-21 | GO         |         0.55 | down/vix15-20 |               0.16 | False          |               nan    | False          |          nan    |         0.86 |             4 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | False         |          nan    | False    |             nan |
 | 2026-12-22 | NO_GO      |         0.60 | down/vix15-20 |               0.23 | False          |               nan    | False          |          nan    |         0.87 |             2 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | True          |            0.96 | False    |             nan |
 | 2026-12-23 | GO         |         0.50 | down/None     |               0.22 | False          |               nan    | True           |         -309.32 |         0.92 |             3 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | False         |          nan    | False    |             nan |
+| 2026-12-24 | NO_GO      |         0.95 | down/vix15-20 |               0.43 | True           |                 0.13 | False          |          nan    |       nan    |             0 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |             nan    | False         |          nan    | False    |             nan |
