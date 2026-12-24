@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-24",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 0.95,
+  "reasons": [
+    "Hard rule half_day: Christmas Eve, NYSE/Nasdaq close 13:00 ET (Alpaca calendar confirms 09:30-13:00). Thin holiday liquidity; the 11:55 exit sits near the early close; no 10:00 ET data of note found; Christmas Day closed tomorrow."
+  ],
+  "sources": [
+    "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-december-21-24-santa-rally-dow-jones-nasdaq-s-p-500-3-5-trading-days-1555451.html https://www.bbntimes.com/financial/s-p-500-futures-rise-1-53-to-7-372-as-the-ai-rebound-lifts-wall-street-what-to-expect-before-pce-inflation-and-the-christmas-week"
+  ],
+  "decided_at": "2026-12-24T08:21:22.922956-05:00"
+}

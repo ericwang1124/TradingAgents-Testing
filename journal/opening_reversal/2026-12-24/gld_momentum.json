@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-24",
+  "rule": {
+    "z_in": 2.5,
+    "notional_x_equity": 1.0,
+    "symbol": "GLD"
+  },
+  "status": "skipped",
+  "dry_run": false,
+  "events": [
+    {
+      "time": "08:21:25",
+      "msg": "skipped: half day"
+    }
+  ],
+  "trades": [],
+  "state": {
+    "sigma1": null,
+    "sigma_days": [],
+    "anchor": null,
+    "pos": 0,
+    "entry_sign": 0,
+    "qty": 0,
+    "entry_price": null,
+    "entry_time": null,
+    "entry_slot": null,
+    "stop_id": null,
+    "cooldown_until": -1,
+    "last_slot": -1,
+    "n_orders": 0
+  },
+  "pnl_usd": 0
+}

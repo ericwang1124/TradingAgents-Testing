@@ -24,4 +24,4 @@ date,decision,confidence,regime,addon_efficiency,addon_signal,addon_shadow_ret_%
 2026-12-18,GO,0.5,down/vix>=20,0.11928745626127128,False,,False,,0.738,2,0,False,0,0,0.0,0.0,0.0,0.0,False,,False,
 2026-12-21,GO,0.55,down/vix15-20,0.15587700858659126,False,,False,,0.856,4,0,False,0,0,0.0,0.0,0.0,0.0,False,,False,
 2026-12-22,NO_GO,0.6,down/vix15-20,0.22839705294125423,False,,False,,0.868,2,0,False,0,0,0.0,0.0,0.0,0.0,True,0.9611303243166669,False,
-2026-12-23,GO,0.5,down/None,0.22275646414041084,False,,True,-309.32,0.921,3,0,False,0,0,0.0,0.0,0.0,,False,,False,
+2026-12-23,GO,0.5,down/None,0.22275646414041084,False,,True,-309.32,0.921,3,0,False,0,0,0.0,0.0,0.0,0.0,False,,False,
