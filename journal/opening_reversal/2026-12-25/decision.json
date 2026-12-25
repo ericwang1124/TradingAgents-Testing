@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-25",
+  "decision": "NO_GO",
+  "size": 0.0,
+  "confidence": 1.0,
+  "reasons": [
+    "Market closed: Christmas Day (Alpaca clock next_open 2026-12-28 09:30 ET)."
+  ],
+  "sources": [
+    "https://paper-api.alpaca.markets/v2/clock"
+  ],
+  "decided_at": "2026-12-25T08:20:53.828354-05:00"
+}

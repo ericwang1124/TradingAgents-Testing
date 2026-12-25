@@ -1,0 +1,1 @@
+# 2026-12-25: market closed — no trading
