@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-28",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rule. Monday data (advance goods trade, inventories) is 8:30, before the open; nothing major found for 10:00-12:00 ET. Main week events are FOMC minutes Wed 14:00 and Chicago PMI Wed, outside the window. Thin year-end liquidity noted but not a concrete NO_GO reason; regime up, SPY +3.2% over 5 days."
+  ],
+  "sources": [
+    "https://www.schaeffersresearch.com/content/news/2026/12/23/the-week-ahead-fed-minutes-highlight-new-years-week"
+  ],
+  "decided_at": "2026-12-28T08:21:34.427561-05:00"
+}
