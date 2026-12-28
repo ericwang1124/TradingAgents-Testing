@@ -134,7 +134,7 @@
     "entry_slot": null,
     "stop_id": null,
     "cooldown_until": -1,
-    "last_slot": 300,
+    "last_slot": 303,
     "n_orders": 0
   },
   "pnl_usd": 0
