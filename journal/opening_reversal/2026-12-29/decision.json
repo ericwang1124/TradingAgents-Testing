@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-29",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.55,
+  "reasons": [
+    "No hard rules. Light calendar: only FHFA and S&P/Case-Shiller home prices (October) at 9:00 ET, before the open; nothing found at 10:00-12:00 ET (December consumer confidence already came out 12-22). Chicago PMI (9:45) and FOMC minutes (14:00) are Wednesday, outside today. Regime up/vix15-20 (VIX 15.4), SPY 738.65, 5-day +1.6%. No dated overnight shock found (no 12-29 futures/Asia coverage in search). Default GO at full size."
+  ],
+  "sources": [
+    "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+  ],
+  "decided_at": "2026-12-29T08:21:57.352631-05:00"
+}
