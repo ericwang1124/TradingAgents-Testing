@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-30",
+  "decision": "GO",
+  "size": 1.0,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rules. Chicago PMI (Dec, cons ~56 vs 57.4) at 9:45 ET is inside the 30-min signal window but before the 10:00 decision; treated as on 11-30 (Chicago PMI day, GO 1.0). Nothing major at 10:00-12:00 (EIA crude 10:30 is minor; pending home sales came out 12-17). FOMC minutes at 14:00 are after the 11:55 exit. Futures roughly flat to slightly up (S&P +0.0-0.15%, Nasdaq +0.2-0.5%); 10y yield near 5.0-5.07% has weighed on stocks the last two sessions. Regime down/vix15-20 (VIX 15.6). Default GO at full size."
+  ],
+  "sources": [
+    "https://www.fxstreet.com/news/dow-jones-futures-steady-as-traders-await-fomc-meeting-minutes-202612300832"
+  ],
+  "decided_at": "2026-12-30T08:21:16.768356-05:00"
+}
