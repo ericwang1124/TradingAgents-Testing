@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-31",
+  "decision": "GO",
+  "size": 0.5,
+  "confidence": 0.5,
+  "reasons": [
+    "No hard rules; jobless claims 8:30 pre-open, no 10:00-12:00 releases; equities full session (bond market early close 14:00, after 11:55 exit). Size cut to 0.5 for a concrete overnight shock: Brent +5-6% on NYT report Trump weighing renewed major strikes on Iran (decision pending, could land intraday), 7 tankers hit mines near Hormuz, Houthi strikes on Saudi ports; S&P futures -0.2 to -0.5% after 3-day slide (Fed minutes confirmed 2027 hikes, 10y ~5.06%). Last trading day of year, thin liquidity."
+  ],
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/ https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
+  ],
+  "decided_at": "2026-12-31T08:21:42.245543-05:00"
+}
