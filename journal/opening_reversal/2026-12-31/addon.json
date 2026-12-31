@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "dry_run": false,
+  "traded": false,
+  "events": [
+    {
+      "time": "10:00:05",
+      "msg": "signal",
+      "open": 728.3,
+      "p10": 727.29,
+      "direction": -1.0,
+      "efficiency": 0.09074573225516822,
+      "bars": 30,
+      "threshold": 0.2307692307692027,
+      "take": false
+    },
+    {
+      "time": "10:00:05",
+      "msg": "no entry (efficiency below threshold or first 30 minutes not up)"
+    }
+  ],
+  "signal": {
+    "open": 728.3,
+    "p10": 727.29,
+    "direction": -1.0,
+    "efficiency": 0.09074573225516822,
+    "bars": 30,
+    "threshold": 0.2307692307692027,
+    "take": false
+  }
+}
