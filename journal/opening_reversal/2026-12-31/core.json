@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-31",
+  "run_at": "2026-12-31T15:45:00.001003-05:00",
+  "equity": 101026.4,
+  "order_type": "market",
+  "exposures": {
+    "BTC-USD": 0.0308,
+    "DBC": 0.041,
+    "GLD": 0.0429,
+    "HYG": 0.139,
+    "IEF": 0.0794,
+    "IWM": 0.0203,
+    "QQQ": 0.097,
+    "RSP": 0.0432,
+    "SPY": 0.2753,
+    "SVXY": 0.0124,
+    "TLT": 0.0539,
+    "UUP": 0.039,
+    "XLK": 0.0361
+  },
+  "targets_usd": {
+    "IBIT": 3108.98,
+    "DBC": 4141.95,
+    "IAU": 4339.04,
+    "HYG": 14039.47,
+    "IEF": 8023.51,
+    "IWM": 2048.96,
+    "QQQ": 9802.74,
+    "RSP": 4359.38,
+    "SPY": 27808.15,
+    "SVXY": 1255.8,
+    "TLT": 5448.8,
+    "UUP": 3941.28,
+    "XLK": 3650.24
+  },
+  "gross_exposure": 0.91,
+  "orders": [
+    {
+      "symbol": "DBC",
+      "side": "sell",
+      "qty": 9,
+      "est_usd": 253.94
+    },
+    {
+      "symbol": "HYG",
+      "side": "sell",
+      "qty": 10,
+      "est_usd": 756.1
+    },
+    {
+      "symbol": "IBIT",
+      "side": "sell",
+      "qty": 11,
+      "est_usd": 306.02
+    },
+    {
+      "symbol": "IEF",
+      "side": "sell",
+      "qty": 3,
+      "est_usd": 269.04
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 7,
+      "est_usd": 5060.23
+    }
+  ],
+  "submitted": [
+    {
+      "symbol": "DBC",
+      "side": "sell",
+      "qty": 9,
+      "filled_qty": 9.0,
+      "attempts": [
+        {
+          "id": "38b7992a-73fa-484d-bf4c-eac92ac041d6",
+          "status": "filled",
+          "filled_qty": 9.0,
+          "avg_price": "28.2"
+        }
+      ]
+    },
+    {
+      "symbol": "HYG",
+      "side": "sell",
+      "qty": 10,
+      "filled_qty": 10.0,
+      "attempts": [
+        {
+          "id": "e92c713b-0260-41b8-8185-946007e86f1d",
+          "status": "filled",
+          "filled_qty": 10.0,
+          "avg_price": "75.61"
+        }
+      ]
+    },
+    {
+      "symbol": "IBIT",
+      "side": "sell",
+      "qty": 11,
+      "filled_qty": 11.0,
+      "attempts": [
+        {
+          "id": "449f7028-5e4a-4415-b1eb-6ae6edfbf505",
+          "status": "filled",
+          "filled_qty": 11.0,
+          "avg_price": "27.81"
+        }
+      ]
+    },
+    {
+      "symbol": "IEF",
+      "side": "sell",
+      "qty": 3,
+      "filled_qty": 3.0,
+      "attempts": [
+        {
+          "id": "cbdcff3d-8f53-4cee-b927-e9f3228f9c54",
+          "status": "filled",
+          "filled_qty": 3.0,
+          "avg_price": "89.67"
+        }
+      ]
+    },
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 7,
+      "filled_qty": 7.0,
+      "attempts": [
+        {
+          "id": "f27d77dc-4a76-4202-84bf-40460aec3fe0",
+          "status": "filled",
+          "filled_qty": 7.0,
+          "avg_price": "722.702857"
+        }
+      ]
+    }
+  ],
+  "dry_run": false,
+  "unfilled": []
+}
