@@ -1,6 +1,6 @@
 # Forward test journal — core portfolio, intraday add-on, fade (shadow)
 
-Sessions logged: 32; add-on signal days: 6; GO decisions: 20; add-on trades: 2, P&L $847; fade shadow signals: 13, avg -0.30R
+Sessions logged: 33; add-on signal days: 6; GO decisions: 20; add-on trades: 2, P&L $847; fade shadow signals: 13, avg -0.30R
 
 GLD momentum sleeve (live since 2026-12-09): 14 sessions, 2 trades, P&L $793; model on SIP bars +13 bp over 13 sessions
 
@@ -46,3 +46,4 @@ Does Claude's morning decision separate good add-on days from bad ones? (shadow 
 | 2026-12-29 | GO         |         0.55 | up/vix15-20   |               0.15 | False          |               nan    | False          |          nan    |         0.98 |             1 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | False         |          nan    | False    |             nan |
 | 2026-12-30 | GO         |         0.50 | down/vix15-20 |               0.05 | False          |               nan    | False          |          nan    |         0.87 |             1 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | False         |          nan    | False    |             nan |
 | 2026-12-31 | GO         |         0.50 | down/vix15-20 |               0.09 | False          |               nan    | False          |          nan    |         0.91 |             5 |               0 | False          |              0 |            0 |         0.00 |         0.00 |          0.00 |               0.00 | True          |           -1.02 | False    |             nan |
+| 2027-01-01 | NO_GO      |         1.00 | nan           |             nan    |                |               nan    | False          |          nan    |       nan    |             0 |               0 |                |              0 |            0 |         0.00 |       nan    |        nan    |             nan    | False         |          nan    | False    |             nan |
